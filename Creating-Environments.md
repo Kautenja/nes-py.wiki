@@ -59,4 +59,23 @@ __all__ = [FooGame.__name__]
 
 # Reference
 
-TODO
+NESEnv features methods to directly interact with the underlying NES emulator.
+
+## Read Byte
+
+`self._read_byte(address)`
+
+This method takes an 8-bit memory address and returns the value of the NES memory
+at this address. It returns the value as an unsigned `int`.
+
+## Write Byte
+
+`self._write_byte(address, value)`
+
+This method takes an 8-bit memory address and an unsigned 8-bit value and writes 
+the value to the given address in the NES memory.
+
+# Super Mario Bros Example
+
+See [gym-super-mario-bros](https://github.com/Kautenja/gym-super-mario-bros) for an 
+example project for Super Mario Bros.
