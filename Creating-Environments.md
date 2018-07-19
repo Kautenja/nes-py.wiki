@@ -20,17 +20,30 @@ class FooGame(NESEnv):
         super(FooGame, self).__init__('TODO: path to ROM for the game')
         # setup any variables to use in the below callbacks here
 
+    def _will_reset(self):
+        """Handle any RAM hacking after a reset occurs."""
+        # use this method to perform setup before and episode resets.
+        # the method returns None
+        pass
+
     def _did_reset(self):
         """Handle any RAM hacking after a reset occurs."""
         # use this method to access the RAM of the emulator 
-        # and perform setup for each episode. the method returns
-        # None
+        # and perform setup for each episode. 
+        # the method returns None
         pass
 
     def _will_step(self):
         """Handle any RAM hacking before a step occurs."""
         # use this method to access the RAM of the emulator 
-        # and perform any necessary modification before a step
+        # and perform any necessary modification before a step.
+        # the method returns None
+        pass
+
+    def _did_step(self):
+        """Handle any RAM hacking before a step occurs."""
+        # use this method to access the RAM of the emulator 
+        # and perform any necessary modification after a step.
         # the method returns None
         pass
 
@@ -56,6 +69,34 @@ class FooGame(NESEnv):
 # explicitly define the outward facing API for the module
 __all__ = [FooGame.__name__]
 ```
+
+## Life Cycle
+
+### Reset
+
+The reset lifecycle executes in order like this pseudocode:
+
+```python
+_will_reset()
+obs = reset()
+_did_reset()
+return obs
+```
+
+### Step
+
+The step lifecycle executes in order like this pseudocode:
+
+```python
+_will_step()
+obs = step()
+_did_step()
+reward = _did_request_reward()
+done = _did_request_done()
+info = _did_request_info()
+return obs, reward, done, info
+```
+
 
 # Reference
 
