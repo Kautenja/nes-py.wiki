@@ -1,0 +1,62 @@
+nes-py provides an interface to building custom OpenAI Gym environments for individual NES games 
+in pure Python. This page provides a reference for this interface with some examples based on 
+**Super Mario Bros.**
+
+# Boilerplate
+
+Use this stub code when defining your own interfaces. It utilizes designs that are backward 
+compatible with python 2, which is highly recommended as nes-py is python 2 compatible.
+
+```python
+"""An OpenAI Gym interface to the NES game <TODO: Game Name>"""
+from nes_py import NESEnv
+
+
+class FooGame(NESEnv):
+    """An OpenAI Gym interface to the NES game <TODO: Game Name>"""
+
+    def __init__(self):
+        """Initialize a new <TODO: Game Name> environment."""
+        super(FooGame, self).__init__('TODO: path to ROM for the game')
+        # setup any variables to use in the below callbacks here
+
+    def _did_reset(self):
+        """Handle any RAM hacking after a reset occurs."""
+        # use this method to access the RAM of the emulator 
+        # and perform setup for each episode. the method returns
+        # None
+        pass
+
+    def _will_step(self):
+        """Handle any RAM hacking before a step occurs."""
+        # use this method to access the RAM of the emulator 
+        # and perform any necessary modification before a step
+        # the method returns None
+        pass
+
+    def _did_request_reward(self):
+        """Calculate and return the reward from a step."""
+        # this method occurs after a step runs on the emulator.
+        # use it to calculate and return the reward.
+        return 0
+
+    def _did_request_done(self):
+        """Calculate and return the done flag."""
+        # this method occurs after a step runs on the emulator.
+        # use it to calculate and return the done flag.
+        return False
+
+    def _did_request_info(self):
+        """Calculate and return the info dictionary."""
+        # this method occurs after a step runs on the emulator.
+        # use it to calculate and return the info dictionary.
+        return {}
+
+
+# explicitly define the outward facing API for the module
+__all__ = [FooGame.__name__]
+```
+
+# Reference
+
+TODO
