@@ -2,13 +2,10 @@ Development circumvents `setuptools` (because it's a complete pain to use). Use 
 
 # Setup
 
-## Clone
+## Fork & Clone
 
-Clone the repository to your system
-
-```shell
-git clone https://github.com/Kautenja/nes-py
-```
+It is recommended to fork the project to your GitHub account before getting started. This 
+will facilitate integrating your changes with a pull request!
 
 ## Install C++ Requirements
 
