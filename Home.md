@@ -1,1 +1,15 @@
-Welcome to the nes-py wiki!
+Welcome to the nes-py wiki! nes-py is not only a full fledged NES emulator for Python, but also 
+an OpenAI Gym interface to the NES!
+
+## Development
+
+If you wish to add features or fix a bug, refer to the 
+[Development](https://github.com/Kautenja/nes-py/wiki/Development) page
+for instructions to get set up.
+
+## Creating Environments
+
+If you plan to create a new environment to an NES game, refer to the 
+[Creating Environments](https://github.com/Kautenja/nes-py/wiki/Creating-Environments)
+pages for some boilerplate code, useful reference material, and an example interface
+to Super Mario Bros.
