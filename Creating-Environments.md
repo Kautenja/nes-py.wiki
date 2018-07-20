@@ -40,18 +40,15 @@ class FooGame(NESEnv):
         # the method returns None
         pass
 
-    @property
-    def _reward(self):
+    def _get_reward(self):
         """Return the reward after a step occurs."""
         return 0
 
-    @property
-    def _done(self):
+    def _get_done(self):
         """Return True if the episode is over, False otherwise."""
         return False
 
-    @property
-    def _info(self):
+    def _get_info(self):
         """Return the info after a step occurs."""
         return {}
 
