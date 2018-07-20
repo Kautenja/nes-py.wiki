@@ -76,10 +76,13 @@ return obs
 The step lifecycle executes in order like this pseudocode:
 
 ```python
+reward = 0
+done = False
+info = {}
 for _ in range(frameskip):
     step()
-    reward = _get_reward()
-    done = _get_done()
+    reward += _get_reward()
+    done = done or _get_done()
     info = _get_info()
 _did_step()
 obs = screen
