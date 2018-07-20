@@ -33,13 +33,6 @@ class FooGame(NESEnv):
         # the method returns None
         pass
 
-    def _will_step(self):
-        """Handle any RAM hacking before a step occurs."""
-        # use this method to access the RAM of the emulator 
-        # and perform any necessary modification before a step.
-        # the method returns None
-        pass
-
     def _did_step(self):
         """Handle any RAM hacking before a step occurs."""
         # use this method to access the RAM of the emulator 
@@ -47,22 +40,19 @@ class FooGame(NESEnv):
         # the method returns None
         pass
 
-    def _did_request_reward(self):
-        """Calculate and return the reward from a step."""
-        # this method occurs after a step runs on the emulator.
-        # use it to calculate and return the reward.
+    @property
+    def _reward(self):
+        """Return the reward after a step occurs."""
         return 0
 
-    def _did_request_done(self):
-        """Calculate and return the done flag."""
-        # this method occurs after a step runs on the emulator.
-        # use it to calculate and return the done flag.
+    @property
+    def _done(self):
+        """Return True if the episode is over, False otherwise."""
         return False
 
-    def _did_request_info(self):
-        """Calculate and return the info dictionary."""
-        # this method occurs after a step runs on the emulator.
-        # use it to calculate and return the info dictionary.
+    @property
+    def _info(self):
+        """Return the info after a step occurs."""
         return {}
 
 
