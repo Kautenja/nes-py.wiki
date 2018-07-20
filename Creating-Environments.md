@@ -68,8 +68,9 @@ The reset lifecycle executes in order like this pseudocode:
 
 ```python
 _will_reset()
-obs = reset()
+reset()
 _did_reset()
+obs = screen
 return obs
 ```
 
@@ -78,8 +79,9 @@ return obs
 The step lifecycle executes in order like this pseudocode:
 
 ```python
-obs = step()
+step()
 _did_step()
+obs = screen
 reward = _reward()
 done = _done()
 info = _info()
