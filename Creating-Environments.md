@@ -92,21 +92,27 @@ NESEnv features methods to directly interact with the underlying NES emulator.
 
 ## Read Byte
 
-`self._read_mem(address)`
+```python
+self._read_mem(address)
+```
 
 This method takes an 8-bit memory address and returns the value of the NES memory
 at this address. It returns the value as an unsigned `int`.
 
 ## Write Byte
 
-`self._write_mem(address, value)`
+```python
+self._write_mem(address, value)
+```
 
 This method takes an 8-bit memory address and an unsigned 8-bit value and writes 
 the value to the given address in the NES memory.
 
 ## Frame Advance
 
-`self._frame_advance(action)`
+```python
+self._frame_advance(action)
+```
 
 This method takes an action similar to step just to advance a frame. Use it in 
 the lifecycle callbacks to skip frames that aren't meant for the agent (e.g.
