@@ -78,12 +78,11 @@ return obs
 The step lifecycle executes in order like this pseudocode:
 
 ```python
-_will_step()
 obs = step()
 _did_step()
-reward = _did_request_reward()
-done = _did_request_done()
-info = _did_request_info()
+reward = _reward()
+done = _done()
+info = _info()
 return obs, reward, done, info
 ```
 
