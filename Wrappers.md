@@ -8,6 +8,8 @@ nes-py includes a full collection of OpenAI Gym wrappers for standard functional
 -   [penalizing deaths using the done flag](#penalizedeathenv)
 -   [caching unmodified rewards for analysis](#rewardcacheenv)
 
+There's also a single [wrap method](#wrap) for combining them together in a streamlined fashion.
+
 # BinarySpaceToDiscreteSpaceEnv
 
 A wrapper to define a much smaller action space. The initializer takes an environment and a list of button lists:
