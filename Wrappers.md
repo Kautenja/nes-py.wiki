@@ -1,4 +1,4 @@
-nes-py includes a full collection of OpenAI Gym wrappers for standard functionality. These functions are located in the `nes_py.wrappers` module.
+nes-py includes a full collection of OpenAI Gym wrappers for standard functionality. These functions are located in the `nes_py.wrappers` module. Functionality covered includes:
 
 -   easily converting the 256 action binary space to a smaller space
 -   clipping rewards in {-1, 0, 1}
