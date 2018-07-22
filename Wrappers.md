@@ -10,7 +10,7 @@ nes-py includes a full collection of OpenAI Gym wrappers for standard functional
 
 # BinarySpaceToDiscreteSpaceEnv
 
-A simple way to define a much smaller action space. The initializer takes an environment and a list of button lists:
+A wrapper to define a much smaller action space. The initializer takes an environment and a list of button lists:
 
 ```python
 from nes_py.wrappers import BinarySpaceToDiscreteSpaceEnv
@@ -53,26 +53,38 @@ env = ClipRewardEnv(env)
 
 # DownsampleEnv
 
+A wrapper to convert RGB frames to Y-channel (Black & White) and resize them. It takes an environment and an image size as a tuple of height, width. By default, the image size is set to 84, 84.
+
 ```python
 from nes_py.wrappers import DownsampleEnv
+env = DownsampleEnv(env, (100, 120))
 ```
 
 # FrameStackEnv
 
+A wrapper to stack the previous `k` frames into an image tensor for each step. It takes an environment and a parameter `k` as the number of frames to stack.
+
 ```python
 from nes_py.wrappers import FrameStackEnv
+env = FrameStackEnv(env, 4)
 ```
 
 # NormalizeRewardEnv
 
+A wrapper to normalize reward about the environment's L-infinity norm. This wrapper only works for environments that have a finite `reward_range` variable (e.g. `reward_range = (-15, 15)`). It divides rewards about the value in the reward range with the largest absolute value.
+
 ```python
 from nes_py.wrappers import NormalizeRewardEnv
+env = NormalizeRewardEnv(env)
 ```
 
 # PenalizeDeathEnv
 
+A wrapper to penalize the agent for terminating episode (i.e. set the reward to a custom penalty when done is True). It takes an environment and a `penalty` value in its constructor.
+
 ```python
 from nes_py.wrappers import PenalizeDeathEnv
+env = PenalizeDeathEnv(env, -15)
 ```
 
 # RewardCacheEnv
