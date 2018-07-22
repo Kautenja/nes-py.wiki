@@ -42,9 +42,9 @@ It is recommended for custom environments to use this wrapper by default. If the
 
 A wrapper to clip rewards based on their sign. i.e.
 
--   if reward > 0 then reward = 1
--   else if reward < 0 then reward = -1
--   else reward = 0
+-   `reward = 1 if reward > 0`
+-   `reward = -1 if reward < 0`
+-   `reward = 0 if reward == 0`
 
 ```python
 from nes_py.wrappers import ClipRewardEnv
