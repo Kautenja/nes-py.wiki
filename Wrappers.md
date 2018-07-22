@@ -126,5 +126,6 @@ env = wrap(env,
     death_penalty=None,
     clip_rewards=True,
     normalize_rewards=False,
-    agent_history_length=3
+    agent_history_length=3,
+)
 ```
