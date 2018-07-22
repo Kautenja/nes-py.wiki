@@ -106,6 +106,19 @@ This wrapper should be the first wrapper used before any other reward mutators i
 
 # wrap
 
+The `wrap` method provides a quick way to wrap an environment using any or all of the above wrappers, with exception of the `BinarySpaceToDiscreteSpaceEnv`, which is special use. It takes the following parameters with default values:
+
+| Parameter            | Default    | Description |
+|:---------------------|:-----------|:------------|
+| env                  | NA         | the environment to wrap (mandatory parameter)
+| cache_rewards        | `True`     | whether to use the reward cache wrapper
+| image_size           | `(84, 84)` | the image size for the downsample wrapper (`None` will disable it)
+| death_penalty        | `-15`      | the value for the death penalty wrapper (`None` will disable it)
+| clip_rewards         | `False`    | whether to use the clip rewards wrapper
+| normalize_rewards    | `False`    | whether to use the normalize rewards wrapper
+| agent_history_length | `4`        | the value for the frame stack wrapper (`None` will disable it)
+
+
 ```python
 from nes_py.wrappers import wrap
 ```
