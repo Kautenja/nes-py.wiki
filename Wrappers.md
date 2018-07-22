@@ -89,9 +89,20 @@ env = PenalizeDeathEnv(env, -15)
 
 # RewardCacheEnv
 
+A wrapper to cache cumulative episode rewards in a list for analysis later. This wrapper is useful to keep track of un-mutated (raw) rewards from the environment. It cumulates the reward over an episode, then caches the value in a list.
+
 ```python
 from nes_py.wrappers import RewardCacheEnv
+env = RewardCacheEnv(env)
 ```
+
+#### Note
+
+The wrapper will add a parameter `episode_rewards` to the `env` and append the cumulative reward at the end of each episode.
+
+#### Note
+
+This wrapper should be the first wrapper used before any other reward mutators if you wish to observe the raw values.
 
 # wrap
 
