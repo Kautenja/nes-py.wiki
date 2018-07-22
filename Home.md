@@ -6,7 +6,7 @@
 </p>
 
 Welcome to the nes-py wiki! nes-py is not only a full fledged NES emulator for Python, but also 
-an OpenAI Gym interface to the NES.
+an OpenAI Gym interface to the NES. These pages describe how to work on core nes-py, or use it to develop an environment of your own.
 
 # Development
 
