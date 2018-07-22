@@ -1,12 +1,12 @@
 nes-py includes a full collection of OpenAI Gym wrappers for standard functionality. These functions are located in the `nes_py.wrappers` module. Functionality covered includes:
 
 -   [easily converting the 256 action binary space to a smaller space](#binaryspacetodiscretespaceenv)
--   [clipping rewards in {-1, 0, 1}](#ClipRewardEnv)
--   downsampling frames to B&W with a smaller size via linear interpolation
--   stacking the previous k frames into a frame tensor
--   normalizing rewards in [-1, 1] using the L-infinity norm
--   penalizing deaths using the done flag
--   caching unmodified rewards for analysis
+-   [clipping rewards in {-1, 0, 1}](#cliprewardenv)
+-   [downsampling frames to B&W with a smaller size via linear interpolation](#downsampleenv)
+-   [stacking the previous k frames into a frame tensor](#framestackenv)
+-   [normalizing rewards in [-1, 1] using the L-infinity norm](#normalizerewardenv)
+-   [penalizing deaths using the done flag](#penalizedeathenv)
+-   [caching unmodified rewards for analysis](#rewardcacheenv)
 
 # BinarySpaceToDiscreteSpaceEnv
 
