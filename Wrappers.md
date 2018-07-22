@@ -110,7 +110,6 @@ The `wrap` method provides a quick way to wrap an environment using any or all o
 
 | Parameter            | Default    | Description |
 |:---------------------|:-----------|:------------|
-| env                  | NA         | the environment to wrap (mandatory parameter)
 | cache_rewards        | `True`     | whether to use the reward cache wrapper
 | image_size           | `(84,84)`  | the image size for the downsample wrapper (`None` will disable it)
 | death_penalty        | `-15`      | the value for the death penalty wrapper (`None` will disable it)
