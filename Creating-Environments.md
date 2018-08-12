@@ -122,6 +122,24 @@ This method takes an action similar to step just to advance a frame. Use it in
 the lifecycle callbacks to skip frames that aren't meant for the agent (e.g.
 loading screens, cutscenes, animations, etc.)
 
+## Create Backup State
+
+```python
+self._backup()
+```
+
+This method creates a backup state that can be restored 
+arbitrarily. It can be used to create an initial state 
+after some proprietary steps.
+
+## Restore Backup State
+
+```python
+self._restore()
+```
+
+Restore to a backed up state.
+
 # Super Mario Bros Example
 
 See [gym-super-mario-bros](https://github.com/Kautenja/gym-super-mario-bros) for an 
