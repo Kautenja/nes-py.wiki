@@ -130,15 +130,17 @@ self._backup()
 
 This method creates a backup state that can be restored 
 arbitrarily. It can be used to create an initial state 
-after some proprietary steps.
+after some proprietary steps. When a backup exists, 
+calls to reset will restore the backup state as the 
+initial point.
 
-## Restore Backup State
+### Delete Backup State
 
 ```python
-self._restore()
+self._del_backup()
 ```
 
-Restore to a backed up state.
+Remove the backup state from the environment.
 
 # Super Mario Bros Example
 
