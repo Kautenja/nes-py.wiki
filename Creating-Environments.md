@@ -33,11 +33,17 @@ class FooGame(NESEnv):
         # the method returns None
         pass
 
-    def _did_step(self):
-        """Handle any RAM hacking before a step occurs."""
-        # use this method to access the RAM of the emulator 
-        # and perform any necessary modification after a step.
-        # the method returns None
+    def _did_step(self, done):
+        """
+        Handle any RAM hacking after a step occurs.
+
+        Args:
+            done: whether the done flag is set to true
+
+        Returns:
+            None
+
+        """
         pass
 
     def _get_reward(self):
