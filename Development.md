@@ -12,7 +12,7 @@ will facilitate integrating your changes with a pull request!
 nes-py should run on any Unix system that is compatible with the following tools.
 
 -   [SConstruct](https://scons.org/)
--   C++11 compatible compiler (e.g. `clang++`, `g++`)
+-   C++11 compatible compiler (e.g. `clang++`, `g++`, `MSVCCompiler`)
 
 ### Debian-based systems
 
