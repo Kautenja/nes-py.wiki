@@ -100,23 +100,21 @@ return obs, reward, done, info
 
 NESEnv features methods to directly interact with the underlying NES emulator.
 
-## Read Byte
+## RAM
+
+The RAM behaves like any other NumPy vector.
+
+### Read Byte
 
 ```python
-self._read_mem(address)
+self.ram[address]
 ```
 
-This method takes an 8-bit memory address and returns the value of the NES memory
-at this address. It returns the value as an unsigned `int`.
-
-## Write Byte
+### Write Byte
 
 ```python
-self._write_mem(address, value)
+self.ram[address] = value
 ```
-
-This method takes an 8-bit memory address and an unsigned 8-bit value and writes 
-the value to the given address in the NES memory.
 
 ## Frame Advance
 
@@ -139,14 +137,6 @@ arbitrarily. It can be used to create an initial state
 after some proprietary steps. When a backup exists, 
 calls to reset will restore the backup state as the 
 initial point.
-
-### Delete Backup State
-
-```python
-self._del_backup()
-```
-
-Remove the backup state from the environment.
 
 # Super Mario Bros Example
 
