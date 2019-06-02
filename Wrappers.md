@@ -1,12 +1,12 @@
 Wrappers for altering the behavior of gym environments.
 
-# BinarySpaceToDiscreteSpaceEnv
+# JoypadSpace
 
 A wrapper to define a much smaller action space. The initializer takes an environment and a list of button lists:
 
 ```python
-from nes_py.wrappers import BinarySpaceToDiscreteSpaceEnv
-env = BinarySpaceToDiscreteSpaceEnv(env, [
+from nes_py.wrappers import JoypadSpace
+env = JoypadSpace(env, [
     ['NOP'],
     ['right', 'A'],
     ['left', 'A'],
